@@ -1,0 +1,1 @@
+./scripts/train_tiny_zero.sh: line 29: trainer.total_epochs=15: command not found
